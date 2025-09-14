@@ -1,0 +1,631 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AiGentic Group - Specialised AI Portfolio Company</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#D4AF37',secondary:'#C0C0C0'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+<style>
+:where([class^="ri-"])::before { content: "\f3c2"; }
+.hero-bg {
+background: linear-gradient(135deg, rgba(87, 181, 231, 0.1) 0%, rgba(141, 211, 199, 0.1) 100%);
+}
+.particle {
+position: absolute;
+background: rgba(87, 181, 231, 0.3);
+border-radius: 50%;
+animation: float 6s ease-in-out infinite;
+}
+@keyframes float {
+0%, 100% { transform: translateY(0px) rotate(0deg); }
+50% { transform: translateY(-20px) rotate(180deg); }
+}
+.gradient-text {
+background: linear-gradient(135deg, #57b5e7, #8dd3c7);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+}
+.nav-blur {
+backdrop-filter: blur(10px);
+background: rgba(255, 255, 255, 0.9);
+}
+.card-hover {
+transition: all 0.3s ease;
+}
+.card-hover:hover {
+transform: translateY(-8px);
+box-shadow: 0 20px 40px rgba(87, 181, 231, 0.15);
+}
+.process-line {
+position: relative;
+}
+.process-line::after {
+content: '';
+position: absolute;
+top: 50%;
+right: -2rem;
+width: 4rem;
+height: 2px;
+background: linear-gradient(90deg, #57b5e7, #8dd3c7);
+}
+.process-line:last-child::after {
+display: none;
+}
+</style>
+</head>
+<body class="bg-white">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-black border-b border-gray-800">
+<div class="max-w-7xl mx-auto px-6 py-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center">
+<img src="https://static.readdy.ai/image/47abc1898608654e6e4b7e6b16d7ede4/d3dfc598563f0bb48beb798464278ceb.png" alt="AiGentic Group Logo" class="h-10">
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a href="#about" class="text-gray-300 hover:text-primary transition-colors"; style="font-weight: 600; font-size: 24px;">About</a>
+<a href="#approach" class="text-gray-300 hover:text-primary transition-colors"; style="font-weight: 600; font-size: 24px;">Approach</a>
+<a href="#portfolio" class="text-gray-300 hover:text-primary transition-colors"; style="font-weight: 600; font-size: 24px;">Portfolio</a>
+<a href="#team" class="text-gray-300 hover:text-primary transition-colors"; style="font-weight: 600; font-size: 24px;">Team</a>
+<a href="#contact" class="text-gray-300 hover:text-primary transition-colors"; style="font-weight: 600; font-size: 24px;">Contact</a>
+</div>
+<button class="md:hidden w-8 h-8 flex items-center justify-center">
+<i class="ri-menu-line text-xl text-white"></i>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center hero-bg overflow-hidden" style="background-image: url('https://readdy.ai/api/search-image?query=Modern%20corporate%20office%20building%20with%20glass%20facade%20and%20AI%20technology%20elements%2C%20professional%20business%20environment%20with%20digital%20networks%20and%20data%20visualization%2C%20clean%20minimalist%20architecture%2C%20soft%20lighting%2C%20contemporary%20design%2C%20financial%20district%20atmosphere%2C%20blue%20and%20teal%20color%20scheme%2C%20high-tech%20ambiance&width=1920&height=1080&seq=hero-bg&orientation=landscape'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent"></div>
+<!-- Animated Particles -->
+<div class="absolute inset-0 overflow-hidden">
+<div class="particle w-2 h-2" style="left: 10%; top: 20%; animation-delay: 0s;"></div>
+<div class="particle w-3 h-3" style="left: 80%; top: 30%; animation-delay: 2s;"></div>
+<div class="particle w-1 h-1" style="left: 60%; top: 60%; animation-delay: 4s;"></div>
+<div class="particle w-2 h-2" style="left: 20%; top: 80%; animation-delay: 1s;"></div>
+<div class="particle w-1 h-1" style="left: 90%; top: 70%; animation-delay: 3s;"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 text-left w-full">
+<div class="max-w-3xl">
+<h1 class="text-6xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight">
+Specialised AI <span style="color: #D6B64B;">Portfolio Company</span>
+</h1>
+<p class="text-xl md:text-2xl text-gray-700 mb-8 leading-relaxed">
+Creating a portfolio of AI-powered companies that revolutionise financial content, market intelligence, and capital markets technology.
+</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary text-white px-8 py-4 !rounded-button text-lg font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">
+Learn More
+</button>
+<button class="border-2 border-primary text-primary px-8 py-4 !rounded-button text-lg font-semibold hover:bg-primary hover:text-white transition-colors whitespace-nowrap">
+Contact Us
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section id="about" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="text-4xl font-bold text-gray-900 mb-6">About AiGentic Group</h2>
+<p class="text-lg text-gray-700 mb-6 leading-relaxed">
+AiGentic Group is a holding company specialising in AI-powered financial technology and media brands. We develop companies that leverage artificial intelligence to transform how financial markets operate and communicate.
+</p>
+<p class="text-lg text-gray-700 leading-relaxed">
+Our focus is on building a portfolio of synergistic brands that collectively create superior value in the capital markets ecosystem.
+</p>
+<div class="mt-8 space-y-4">
+<div class="flex items-center space-x-3">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-ai-generate text-primary text-lg"></i>
+</div>
+<span class="text-gray-700">AI-Powered Financial Solutions</span>
+</div>
+<div class="flex items-center space-x-3">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-line-chart-line text-primary text-lg"></i>
+</div>
+<span class="text-gray-700">Market Intelligence Technology</span>
+</div>
+<div class="flex items-center space-x-3">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-building-line text-primary text-lg"></i>
+</div>
+<span class="text-gray-700">Portfolio Company Development</span>
+</div>
+</div>
+</div>
+<div class="relative">
+<img src="https://readdy.ai/api/search-image?query=Modern%20AI%20technology%20infographic%20showing%20financial%20data%20networks%20and%20market%20intelligence%20systems%2C%20clean%20professional%20design%20with%20interconnected%20nodes%20and%20data%20flows%2C%20blue%20and%20teal%20color%20scheme%2C%20corporate%20technology%20visualization%2C%20digital%20transformation%20in%20finance%2C%20sophisticated%20business%20graphics&width=600&height=500&seq=about-infographic&orientation=landscape" alt="AI Financial Technology" class="w-full h-96 object-cover object-top rounded-2xl shadow-lg">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent rounded-2xl"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Approach -->
+<section id="approach" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Our Approach</h2>
+<p class="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
+AiGentic Group builds companies through shared expertise and centralised resources. Our portfolio companies benefit from integrated technology development, combined marketing capabilities, and strategic coordination while maintaining their distinct market positions.
+</p>
+<p class="text-lg text-primary font-semibold mt-4">
+This collaborative approach creates operational efficiencies and competitive advantages that gives AiGentic Group its operational moat.
+</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="text-center process-line">
+<div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+<div class="w-12 h-12 flex items-center justify-center">
+<i class="ri-team-line text-primary text-2xl"></i>
+</div>
+</div>
+<h3 class="text-xl font-bold text-gray-900 mb-4">Shared Expertise</h3>
+<p class="text-gray-700">Combined knowledge across AI development, financial markets, and business strategy</p>
+</div>
+<div class="text-center process-line">
+<div class="w-20 h-20 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+<div class="w-12 h-12 flex items-center justify-center">
+<i class="ri-database-2-line text-secondary text-2xl"></i>
+</div>
+</div>
+<h3 class="text-xl font-bold text-gray-900 mb-4">Centralised Resources</h3>
+<p class="text-gray-700">Integrated technology infrastructure and operational support systems</p>
+</div>
+<div class="text-center">
+<div class="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+<div class="w-12 h-12 flex items-center justify-center">
+<i class="ri-links-line text-primary text-2xl"></i>
+</div>
+</div>
+<h3 class="text-xl font-bold text-gray-900 mb-4">Strategic Coordination</h3>
+<p class="text-gray-700">Aligned market positioning and coordinated growth strategies</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Investment Focus -->
+<section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Our Investment Focus</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+<div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-article-line text-primary text-xl"></i>
+</div>
+</div>
+<h3 class="text-xl font-bold text-gray-900 mb-4">AI-Powered Financial Media</h3>
+<p class="text-gray-700 leading-relaxed">
+We develop brands that use artificial intelligence to create superior financial content and analysis for investors and market participants.
+</p>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+<div class="w-16 h-16 bg-secondary/10 rounded-xl flex items-center justify-center mb-6">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-cpu-line text-secondary text-xl"></i>
+</div>
+</div>
+<h3 class="text-xl font-bold text-gray-900 mb-4">Capital Markets Technology</h3>
+<p class="text-gray-700 leading-relaxed">
+Our portfolio companies build specialised AI systems for financial data processing, market intelligence, and automated content generation.
+</p>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+<div class="w-16 h-16 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+<div class="w-8 h-8 flex items-center justify-center">
+<i class="ri-share-forward-line text-primary text-xl"></i>
+</div>
+</div>
+<h3 class="text-xl font-bold text-gray-900 mb-4">Strategic Synergies</h3>
+<p class="text-gray-700 leading-relaxed">
+We focus on brands that complement each other, creating an integrated ecosystem with amplified market impact.
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Companies -->
+<section id="portfolio" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Our Portfolio Companies</h2>
+</div>
+<div class="grid lg:grid-cols-3 gap-8">
+<div class="bg-gray-50 p-8 rounded-2xl card-hover">
+<div class="mb-6">
+<div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-flask-line text-white text-lg"></i>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-gray-900">AiGentic Labs</h3>
+</div>
+<p class="text-gray-700 mb-6 leading-relaxed">
+Our technology development company building specialised AI systems for financial markets. AiGentic Labs creates the proprietary models and automated workflows that power our entire ecosystem, including advanced research systems, content generation tools, and specialised financial AI models.
+</p>
+<button class="text-primary font-semibold hover:text-primary/80 transition-colors whitespace-nowrap">
+Learn More <i class="ri-arrow-right-line ml-1"></i>
+</button>
+</div>
+<div class="bg-gray-50 p-8 rounded-2xl card-hover">
+<div class="mb-6">
+<div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mb-4">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-search-eye-line text-white text-lg"></i>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-gray-900">Discovery Alert</h3>
+</div>
+<p class="text-gray-700 mb-6 leading-relaxed">
+Established financial media brand specialising in mining and energy sector coverage. Provides real-time alerts on significant mineral discoveries and comprehensive analysis of ASX-listed mining and energy companies. A proven revenue-generating platform with strong market presence.
+</p>
+<button class="text-primary font-semibold hover:text-primary/80 transition-colors whitespace-nowrap">
+Learn More <i class="ri-arrow-right-line ml-1"></i>
+</button>
+</div>
+<div class="bg-gray-50 p-8 rounded-2xl card-hover">
+<div class="mb-6">
+<div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-stock-line text-white text-lg"></i>
+</div>
+</div>
+<h3 class="text-2xl font-bold text-gray-900">Stock Wire X</h3>
+</div>
+<p class="text-gray-700 mb-6 leading-relaxed">
+AI-powered financial publication delivering in-depth analysis and commentary for ASX-listed companies in technology, biotechnology, healthcare, finance, and industrial sectors. Focused on providing clear, accessible insights for retail and professional investors.
+</p>
+<button class="text-primary font-semibold hover:text-primary/80 transition-colors whitespace-nowrap">
+Learn More <i class="ri-arrow-right-line ml-1"></i>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section id="team" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Our Team</h2>
+<div class="max-w-4xl mx-auto bg-white p-8 rounded-2xl shadow-lg">
+<p class="text-lg text-gray-700 leading-relaxed">
+AiGentic Group brings together a unique blend of expertise spanning AI engineering, financial markets, business strategy, and digital marketing. Our team combines deep technical knowledge in machine learning and automation with proven experience in scaling technology companies and navigating capital markets. This multidisciplinary approach enables us to build AI solutions that truly understand both the technical possibilities and market realities of financial services.
+</p>
+</div>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white p-6 rounded-2xl shadow-lg text-center card-hover">
+<div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+<div class="w-12 h-12 flex items-center justify-center">
+<i class="ri-user-line text-gray-400 text-2xl"></i>
+</div>
+</div>
+<h3 class="text-lg font-bold text-gray-900 mb-2">Team Member</h3>
+<p class="text-gray-600 mb-4">Position Title</p>
+<button class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center mx-auto">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-linkedin-fill text-white text-sm"></i>
+</div>
+</button>
+</div>
+<div class="bg-white p-6 rounded-2xl shadow-lg text-center card-hover">
+<div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+<div class="w-12 h-12 flex items-center justify-center">
+<i class="ri-user-line text-gray-400 text-2xl"></i>
+</div>
+</div>
+<h3 class="text-lg font-bold text-gray-900 mb-2">Team Member</h3>
+<p class="text-gray-600 mb-4">Position Title</p>
+<button class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center mx-auto">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-linkedin-fill text-white text-sm"></i>
+</div>
+</button>
+</div>
+<div class="bg-white p-6 rounded-2xl shadow-lg text-center card-hover">
+<div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+<div class="w-12 h-12 flex items-center justify-center">
+<i class="ri-user-line text-gray-400 text-2xl"></i>
+</div>
+</div>
+<h3 class="text-lg font-bold text-gray-900 mb-2">Team Member</h3>
+<p class="text-gray-600 mb-4">Position Title</p>
+<button class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center mx-auto">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-linkedin-fill text-white text-sm"></i>
+</div>
+</button>
+</div>
+<div class="bg-white p-6 rounded-2xl shadow-lg text-center card-hover">
+<div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+<div class="w-12 h-12 flex items-center justify-center">
+<i class="ri-user-line text-gray-400 text-2xl"></i>
+</div>
+</div>
+<h3 class="text-lg font-bold text-gray-900 mb-2">Team Member</h3>
+<p class="text-gray-600 mb-4">Position Title</p>
+<button class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center mx-auto">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-linkedin-fill text-white text-sm"></i>
+</div>
+</button>
+</div>
+<div class="bg-white p-6 rounded-2xl shadow-lg text-center card-hover">
+<div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+<div class="w-12 h-12 flex items-center justify-center">
+<i class="ri-user-line text-gray-400 text-2xl"></i>
+</div>
+</div>
+<h3 class="text-lg font-bold text-gray-900 mb-2">Team Member</h3>
+<p class="text-gray-600 mb-4">Position Title</p>
+<button class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center mx-auto">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-linkedin-fill text-white text-sm"></i>
+</div>
+</button>
+</div>
+<div class="bg-white p-6 rounded-2xl shadow-lg text-center card-hover">
+<div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+<div class="w-12 h-12 flex items-center justify-center">
+<i class="ri-user-line text-gray-400 text-2xl"></i>
+</div>
+</div>
+<h3 class="text-lg font-bold text-gray-900 mb-2">Team Member</h3>
+<p class="text-gray-600 mb-4">Position Title</p>
+<button class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center mx-auto">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-linkedin-fill text-white text-sm"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Investment Strategy -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Investment Strategy</h2>
+<p class="text-lg text-gray-700 mb-6 leading-relaxed">
+AiGentic Group develops AI-focused brands that enhance our financial markets ecosystem. We provide strategic oversight, shared resources, and growth capital to build market-leading companies.
+</p>
+<p class="text-lg text-gray-700 mb-8 leading-relaxed">
+Our approach combines operational expertise with cutting-edge AI technology to create sustainable competitive advantages in the financial services sector.
+</p>
+<div class="space-y-4">
+<div class="flex items-center space-x-3">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-focus-3-line text-primary text-lg"></i>
+</div>
+<span class="text-gray-700">Strategic Oversight & Direction</span>
+</div>
+<div class="flex items-center space-x-3">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-resources-line text-primary text-lg"></i>
+</div>
+<span class="text-gray-700">Shared Resources & Infrastructure</span>
+</div>
+<div class="flex items-center space-x-3">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-funds-line text-primary text-lg"></i>
+</div>
+<span class="text-gray-700">Growth Capital Investment</span>
+</div>
+</div>
+</div>
+<div class="relative">
+<img src="https://readdy.ai/api/search-image?query=Professional%20investment%20strategy%20diagram%20showing%20interconnected%20business%20ecosystem%20with%20AI%20technology%20nodes%2C%20modern%20corporate%20visualization%20with%20clean%20lines%20and%20geometric%20shapes%2C%20blue%20and%20teal%20color%20scheme%2C%20financial%20growth%20charts%20and%20network%20connections%2C%20sophisticated%20business%20intelligence%20graphics&width=600&height=500&seq=strategy-chart&orientation=landscape" alt="Investment Strategy" class="w-full h-96 object-cover object-top rounded-2xl shadow-lg">
+<div class="absolute inset-0 bg-gradient-to-t from-secondary/20 to-transparent rounded-2xl"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section id="contact" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Contact</h2>
+<p class="text-xl text-gray-700">For investment opportunities and strategic partnerships</p>
+</div>
+<div class="grid md:grid-cols-2 gap-12">
+<div class="bg-white p-8 rounded-2xl shadow-lg">
+<h3 class="text-2xl font-bold text-gray-900 mb-6">Get In Touch</h3>
+<form class="space-y-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Name</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-sm">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+<input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-sm">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Company</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-sm">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+<textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-sm resize-none"></textarea>
+</div>
+<button type="submit" class="w-full bg-primary text-white py-3 !rounded-button font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">
+Send Message
+</button>
+</form>
+</div>
+<div class="space-y-8">
+<div class="bg-white p-8 rounded-2xl shadow-lg">
+<div class="flex items-center space-x-4 mb-4">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-map-pin-line text-primary text-lg"></i>
+</div>
+</div>
+<div>
+<h4 class="text-lg font-bold text-gray-900">Location</h4>
+<p class="text-gray-700">Perth, Western Australia</p>
+</div>
+</div>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-lg">
+<div class="flex items-center space-x-4 mb-4">
+<div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-mail-line text-secondary text-lg"></i>
+</div>
+</div>
+<div>
+<h4 class="text-lg font-bold text-gray-900">Email</h4>
+<a href="mailto:info@aigenticgroup.com.au" class="text-primary hover:text-primary/80 transition-colors">info@aigenticgroup.com.au</a>
+</div>
+</div>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-lg">
+<h4 class="text-lg font-bold text-gray-900 mb-4">Connect With Us</h4>
+<div class="flex space-x-4">
+<button class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center hover:bg-blue-700 transition-colors">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-linkedin-fill text-white text-sm"></i>
+</div>
+</button>
+<button class="w-10 h-10 bg-gray-900 rounded-lg flex items-center justify-center hover:bg-gray-800 transition-colors">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-twitter-x-fill text-white text-sm"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-gray-900 text-white py-12">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-3 gap-8">
+<div>
+<div> <img style="width: 200px; height: 50px;" src="https://i.ibb.co.com/TDHBSSsq/LOGO.png"></div>
+<p class="text-gray-400 leading-relaxed">
+Investment holding company focused on AI-powered financial technology.
+</p>
+</div>
+<div>
+<h4 class="text-lg font-bold mb-4">Quick Links</h4>
+<div class="space-y-2">
+<a href="#about" class="block text-gray-400 hover:text-white transition-colors">About</a>
+<a href="#portfolio" class="block text-gray-400 hover:text-white transition-colors">Portfolio</a>
+<a href="#team" class="block text-gray-400 hover:text-white transition-colors">Team</a>
+<a href="#contact" class="block text-gray-400 hover:text-white transition-colors">Contact</a>
+</div>
+</div>
+<div>
+<h4 class="text-lg font-bold mb-4">Stay Updated</h4>
+<p class="text-gray-400 mb-4">Subscribe to our newsletter for the latest updates</p>
+<div class="flex gap-2">
+<input type="email" placeholder="Your email" class="flex-1 px-4 py-2 bg-gray-800 border border-gray-700 rounded-lg text-white placeholder-gray-400 focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-sm">
+<button class="bg-primary text-white px-6 py-2 !rounded-button font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">
+Subscribe
+</button>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-800 mt-12 pt-8 text-center">
+<p class="text-gray-400">© 2025 AiGentic Group. Investment holding company focused on AI-powered financial technology. Designed By @devmafuzur</p>
+</div>
+</div>
+</footer>
+<script id="smooth-scroll">
+document.addEventListener('DOMContentLoaded', function() {
+const links = document.querySelectorAll('a[href^="#"]');
+links.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href');
+const targetElement = document.querySelector(targetId);
+if (targetElement) {
+const offsetTop = targetElement.offsetTop - 80;
+window.scrollTo({
+top: offsetTop,
+behavior: 'smooth'
+});
+}
+});
+});
+});
+</script>
+<script id="mobile-menu">
+document.addEventListener('DOMContentLoaded', function() {
+const menuButton = document.querySelector('.md\\:hidden');
+const nav = document.querySelector('nav');
+let mobileMenu = null;
+menuButton.addEventListener('click', function() {
+if (!mobileMenu) {
+mobileMenu = document.createElement('div');
+mobileMenu.className = 'md:hidden bg-white border-t border-gray-100 py-4';
+mobileMenu.innerHTML = `
+<div class="px-6 space-y-4">
+<a href="#about" class="block text-gray-700 hover:text-primary transition-colors">About</a>
+<a href="#approach" class="block text-gray-700 hover:text-primary transition-colors">Approach</a>
+<a href="#portfolio" class="block text-gray-700 hover:text-primary transition-colors">Portfolio</a>
+<a href="#team" class="block text-gray-700 hover:text-primary transition-colors">Team</a>
+<a href="#contact" class="block text-gray-700 hover:text-primary transition-colors">Contact</a>
+</div>
+`;
+nav.appendChild(mobileMenu);
+} else {
+mobileMenu.remove();
+mobileMenu = null;
+}
+});
+});
+</script>
+<script id="form-handling">
+document.addEventListener('DOMContentLoaded', function() {
+const contactForm = document.querySelector('form');
+contactForm.addEventListener('submit', function(e) {
+e.preventDefault();
+const submitButton = this.querySelector('button[type="submit"]');
+const originalText = submitButton.textContent;
+submitButton.textContent = 'Sending...';
+submitButton.disabled = true;
+setTimeout(() => {
+submitButton.textContent = 'Message Sent!';
+setTimeout(() => {
+submitButton.textContent = originalText;
+submitButton.disabled = false;
+this.reset();
+}, 2000);
+}, 1000);
+});
+});
+</script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'N-Hn0F4eXxxDDAoG2sjnhA';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
